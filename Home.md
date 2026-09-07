@@ -1,86 +1,49 @@
-# 👋 Welcome to the **AI Stats** Wiki
+# Welcome to the Phaseo Wiki
 
-**AI Stats** is your central hub to track, compare, and understand the ever-growing landscape of artificial intelligence models.
+Phaseo is a unified AI gateway and model intelligence platform for teams building with AI APIs.
 
-This wiki will guide you through:
+Use Phaseo to:
 
-- 📁 Understanding the structure of the project  
-- 🛠 How to contribute new models or fix incorrect data  
-- 💡 Feature ideas and future plans  
-- 🧠 Key terminology used across the site  
-- 🌍 Our vision for a collaborative, transparent AI ecosystem
+- Route requests through one OpenAI-compatible API.
+- Compare models by quality, price, context length, latency, throughput, and provider coverage.
+- Track usage, spend, and reliability across teams and apps.
+- Build with SDKs, management APIs, and routing controls.
 
----
+## Get started
 
-## 🚀 What is AI Stats?
+- [Website](https://phaseo.app)
+- [Documentation](https://phaseo.app/docs/v1)
+- [API reference](https://phaseo.app/docs/v1/api-reference/introduction)
+- [Repository and quickstart](https://github.com/phaseoteam/Phaseo#quickstart)
 
-AI Stats is an open-source, community-powered platform built to solve a growing problem:
+## Project structure
 
-> It's hard to keep up with the rapid pace of new AI models, benchmarks, and capabilities.
+Phaseo is a pnpm and Turborepo monorepo. The web app uses Next.js, React, and Tailwind CSS; the gateway runs on Cloudflare Workers with Hono.
 
-With AI Stats, you can:
+| Directory | Purpose |
+| --- | --- |
+| [`apps/web`](https://github.com/phaseoteam/Phaseo/tree/main/apps/web) | Website, dashboard, and model catalog. |
+| [`apps/api`](https://github.com/phaseoteam/Phaseo/tree/main/apps/api) | Gateway API. |
+| [`apps/docs`](https://github.com/phaseoteam/Phaseo/tree/main/apps/docs) | Documentation and OpenAPI reference. |
+| [`packages/sdk`](https://github.com/phaseoteam/Phaseo/tree/main/packages/sdk) | Client and Agent SDKs. |
+| [`packages/data/catalog`](https://github.com/phaseoteam/Phaseo/tree/main/packages/data/catalog) | Model, provider, pricing, and benchmark data. |
+| [`examples`](https://github.com/phaseoteam/Phaseo/tree/main/examples) | Example apps and integrations. |
+| [`scripts`](https://github.com/phaseoteam/Phaseo/tree/main/scripts) | Validation, release, and maintenance tooling. |
 
-- View **recently released models**
-- Compare their **benchmark scores**, **context lengths**, **providers**, and more
-- Track **performance trends over time**
-- Explore detailed model metadata in one clean, searchable interface
+See the [README](https://github.com/phaseoteam/Phaseo#local-development) for local development instructions.
 
-We aim to make this the **go-to reference** for anyone working with or exploring AI — developers, researchers, and enthusiasts alike.
+## Contributing
 
----
+Contributions are welcome across the gateway, web app, docs, SDKs, examples, and catalog data. You can add missing models, update benchmark scores, report bugs, suggest features, or improve the platform.
 
-## 🧱 Project Structure
+Read the [Contributing Guide](https://github.com/phaseoteam/Phaseo/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/phaseoteam/Phaseo/blob/main/CODE_OF_CONDUCT.md) before opening a pull request.
 
-The project is primarily built on:
+## Community
 
-- **Next.js** — for rendering the site
-- **Tailwind CSS** — for styling
-- **JSON files** — all data is stored as structured JSON for easy contributions
-- **GitHub** — open collaboration through issues and pull requests
+- [GitHub Issues](https://github.com/phaseoteam/Phaseo/issues)
+- [X](https://x.com/phaseoteam)
+- [Discord](https://discord.gg/aQyywCvgZ5)
 
-Explore the relevant directories:
+## License
 
-- `models/` – AI model data  
-- `benchmarks/` – Benchmark definitions  
-- `providers/` – Model creators or hosting platforms  
-- `api_providers/` – APIs offering access to models  
-
-See the [`types.ts`](../blob/main/types.ts) file for the expected JSON structure.
-
----
-
-## 🤝 How to Contribute
-
-We welcome all types of contributions, whether you're:
-
-- Adding a missing model
-- Updating a benchmark score
-- Reporting a bug
-- Suggesting a new feature
-- Improving the site layout or performance
-
-➡️ Head to the [Contributing Guide](./Contributing) to get started.
-
----
-
-## 📌 Current Status
-
-> ⚠️ **Alpha Phase** — We’re still actively collecting data and improving stability.
-
-The site is live, but not every model or benchmark is available yet. There will be bugs, and some data may be incomplete. Your feedback and support are critical in helping us grow and improve.
-
----
-
-## 📬 Get In Touch
-
-Questions or ideas? Want to help out?
-
-- [GitHub Issues](https://github.com/DanielButler1/AI-Stats/issues)
-- [Twitter](https://x.com/DanielButler001)
-- [Discord Community](https://discord.gg/zDw73wamdX)
-
----
-
-## 📄 License
-
-AI Stats is provided under a non-commercial open-source license. See the [LICENSE](../blob/main/LICENSE) for full details.
+Phaseo's core applications are licensed under AGPL-3.0. Client SDKs are licensed separately under MIT. See the [LICENSE](https://github.com/phaseoteam/Phaseo/blob/main/LICENSE) and individual SDK license files for full terms.
